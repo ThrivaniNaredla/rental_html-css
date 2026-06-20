@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Project</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+        <style>
+            .carousel-inner{
+                color: black;
+            }
+            .feature-icon {
+    width: 4rem;
+    height: 4rem;
+    border-radius: .75rem;
+    
+}
+.card-img-top{
+    height: 220px;
+    object-fit: cover;
+}
+        </style>
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+            crossorigin="anonymous">
+        <link rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    </head>
+    <body class="p-5">
+        <!-- navBar -->
+        <header>
+            <nav
+                class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+                <div class="container">
+
+                    <!-- Logo -->
+                    <a class="navbar-brand fw-bold text-primary" href="#">
+                        🐾 Pet Paradise
+                    </a>
+
+                    <!-- Mobile Toggle -->
+                    <button class="navbar-toggler" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#petNavbar">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <!-- Navbar Links -->
+                    <div class="collapse navbar-collapse" id="petNavbar">
+
+                        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+
+                            <li class="nav-item">
+                                <a class="nav-link active fw-semibold"
+                                    href="#">Home</a>
+                            </li>
+
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#"
+                                    data-bs-toggle="dropdown">
+                                    Shop Pets
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item"
+                                            href="#">Dogs</a></li>
+                                    <li><a class="dropdown-item"
+                                            href="#">Cats</a></li>
+                                    <li><a class="dropdown-item"
+                                            href="#">Birds</a></li>
+                                    <li><a class="dropdown-item"
+                                            href="#">Fish</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Pet Food</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Accessories</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Pet Care</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Blog</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Contact</a>
+                            </li>
+
+                        </ul>
+
+                        <!-- Search -->
+                        <form class="d-flex me-3">
+                            <input class="form-control" type="search"
+                                placeholder="Search products...">
+                        </form>
+
+                        <!-- Action Buttons -->
+                        <div class="d-flex gap-2">
+                            <button class="btn btn-outline-primary">
+                                🛒 Cart
+                            </button>
+                            <button class="btn btn-primary">
+                                Login
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <!-- hero section -->
+        <section>
+            <div class="px-4 py-5 my-5 text-center "> <img
+                    class="d-block mx-auto mb-4 rounded .shadow-sm"
+                    src="./images/german shepard.jpg" alt
+                    width="45%" height="45% "> <h1
+                    class="display-5 fw-bold text-body-emphasis">Find Your
+                    Perfect Companion</h1> <div class="col-lg-6 mx-auto"> <p
+                        class="lead mb-4">Discover healthy, happy, and lovable
+                        pets ready to become part of your family.
+                        From playful puppies and adorable kittens to colorful
+                        birds and beautiful fish,
+                        we offer everything you need to care for your furry and
+                        feathered friends.</p> <div
+                        class="d-grid gap-2 d-sm-flex justify-content-sm-center">
+                        <button type="button"
+                            class="btn btn-primary btn-lg px-4 gap-3">Shop
+                            Now</button> <button type="button"
+                            class="btn btn-outline-secondary btn-lg px-4">Explore
+                            Pets</button>
+                    </div> </div> </div>
+        </section>
+
+        <section>
+            <div class="row ">
+                <div class="col-lg-3 col-md-6 mb-4 d-flex">
+                    <div class="card shadow-sm h-100">
+                        <img src="https://www.thesprucepets.com/thmb/vCFM42-4F2V1s80mJRoDp4pN_pc=/4000x0/filters:no_upscale():strip_icc()/spruce-pets-german-dog-breeds-update-0c81efd9f89c4e41880e3113d55877c9.jpg"
+                            class="card-img-top" alt="German Shepherd">
+
+                        <div class="card-body">
+                            <h5 class="card-title">German Shepherd</h5>
+
+                            <p class="card-text">
+                                Courageous and highly intelligent. German
+                                Shepherds are great companions,
+                                protectors, and working dogs.
+                            </p>
+
+                            <a href="#" class="btn btn-primary mt-auto">
+                                View Details
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4 d-flex">
+                    <div class="card shadow-sm h-100">
+                        <img src="https://cdn.shopify.com/s/files/1/0582/8349/1478/files/animal-cute-spitz.jpg?v=1739339085" class="card-img-top"
+                            alt="Persian Cat">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Persian Cat</h5>
+
+                            <p class="card-text">
+                                Calm, gentle, and elegant. Persian cats are
+                                loved for their fluffy coats,
+                                sweet personalities, and relaxed temperament.
+                            </p>
+
+                            <a href="#" class="btn btn-primary mt-auto">
+                                View Details
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4 d-flex">
+                    <div class="card shadow-sm h-100">
+                        <img src="https://plus.unsplash.com/premium_photo-1694819488591-a43907d1c5cc?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Y3V0ZSUyMGRvZ3N8ZW58MHx8MHx8fDA%3D"
+                            class="card-img-top" alt="Golden Retriever">
+                        <div class="card-body">
+                            <h5 class="card-title">Golden Retriever</h5>
+                            <p class="card-text">
+                                Friendly and loyal. Golden Retrievers are
+                                excellent family pets with a playful
+                                personality.
+                            </p>
+                            <a href="#" class="btn btn-primary mt-auto">View
+                                Details</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4 d-flex">
+                    <div class="card shadow-sm h-100">
+                        <img src="https://cdn.pixabay.com/photo/2015/11/17/13/13/puppy-1047521_1280.jpg" class="card-img-top"
+                            alt="Labrador Retriever">
+                        <div class="card-body">
+                            <h5 class="card-title">Labrador Retriever</h5>
+                            <p class="card-text">
+                                Energetic and affectionate. Labradors are known
+                                for their friendly nature and intelligence.
+                            </p>
+                            <a href="#" class="btn btn-primary mt-auto">View
+                                Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4 d-flex">
+                    <div class="card shadow-sm h-100">
+                        <img src="https://hips.hearstapps.com/hmg-prod/images/best-guard-dogs-1650302456.jpeg?crop=0.754xw:1.00xh;0.0651xw,0&resize=1200:*" class="card-img-top"
+                            alt="Beagle">
+                        <div class="card-body">
+                            <h5 class="card-title">Beagle</h5>
+                            <p class="card-text">
+                                Curious and cheerful. Beagles are small, active
+                                dogs with an excellent sense of smell.
+                            </p>
+                            <a href="#" class="btn btn-primary mt-auto">View
+                                Details</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4 d-flex">
+                    <div class="card shadow-sm h-100">
+                        <img src="https://headsupfortails.com/cdn/shop/articles/Siamese_Cat_Profile_Blog_images__Diet-Based_Joint_Skin_Support_for_Senior_Dogs.jpg?v=1759226966"
+                            class="card-img-top"
+                            alt="Siamese Cat">
+                        <div class="card-body">
+                            <h5 class="card-title">Siamese Cat</h5>
+                            <p class="card-text">
+                                Vocal and affectionate. Siamese cats are
+                                intelligent and enjoy human interaction.
+                            </p>
+                            <a href="#" class="btn btn-primary mt-auto">View
+                                Details</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4 d-flex">
+                    <div class="card shadow-sm h-100">
+                        <img src="https://headsupfortails.com/cdn/shop/articles/Maine_Coon_Cat_Breed_Guide_37867989-7b75-465d-be5a-e188f51e67d3_x630.jpg?v=1754547063"
+                            class="card-img-top"
+                            alt="Maine Coon">
+                        <div class="card-body">
+                            <h5 class="card-title">Maine Coon</h5>
+                            <p class="card-text">
+                                Gentle giants with friendly personalities and
+                                beautiful long fur coats.
+                            </p>
+                            <a href="#" class="btn btn-primary mt-auto">View
+                                Details</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4 d-flex">
+                    <div class="card shadow-sm h-100">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOYr5FcmrHwm0-vO2Rrq2qYfbkA2BvobK9gYObLgBU4w7L9erZp73AXWYZ&s=10" class="card-img-top"
+                            alt="Cockatiel">
+                        <div class="card-body">
+                            <h5 class="card-title">Cockatiel</h5>
+                            <p class="card-text">
+                                Friendly and playful birds known for their
+                                charming whistles and affectionate behavior.
+                            </p>
+                            <a href="#" class="btn btn-primary mt-auto">View
+                                Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4 d-flex">
+                    <div class="card shadow-sm h-100">
+                        <img src="https://www.aejames.com/wp-content/uploads/2019/01/Parakeet-Care-1-1024x683.jpg" class="card-img-top"
+                            alt="Parakeet">
+                        <div class="card-body">
+                            <h5 class="card-title">Parakeet</h5>
+                            <p class="card-text">
+                                Colorful and social birds that are easy to care
+                                for and great for beginners.
+                            </p>
+                            <a href="#" class="btn btn-primary mt-auto">View
+                                Details</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4 d-flex">
+                    <div class="card shadow-sm h-100">
+                        <img src="https://freshwateraquatica.org/cdn/shop/products/lg_39507_Fantail_Goldfish_Red.jpg?v=1693570381"
+                            class="card-img-top"
+                            alt="Goldfish">
+                        <div class="card-body">
+                            <h5 class="card-title">Goldfish</h5>
+                            <p class="card-text">
+                                Peaceful and beautiful fish that add color and
+                                elegance to any aquarium.
+                            </p>
+                            <a href="#" class="btn btn-primary mt-auto">View
+                                Details</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4 d-flex">
+                    <div class="card shadow-sm h-100">
+                        <img src="https://hips.hearstapps.com/hmg-prod/images/beagle-dog-on-the-lawn-royalty-free-image-566943335-1556145876.jpg?crop=1.00xw:0.758xh;0,0.167xh&resize=640:*" class="card-img-top"
+                            alt="Betta Fish">
+                        <div class="card-body">
+                            <h5 class="card-title">Betta Fish</h5>
+                            <p class="card-text">
+                                Vibrant and graceful fish famous for their
+                                flowing fins and striking colors.
+                            </p>
+                            <a href="#" class="btn btn-primary mt-auto">View
+                                Details</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4 d-flex">
+                    <div class="card shadow-sm h-100">
+                        <img src="https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxjb2xsZWN0aW9uLXBhZ2V8MnxDNnk5YXpPZlh2b3x8ZW58MHx8fHx8" class="card-img-top"
+                            alt="Rabbit">
+                        <div class="card-body">
+                            <h5 class="card-title">Rabbit</h5>
+                            <p class="card-text">
+                                Gentle and adorable pets that are playful,
+                                social, and easy to bond with.
+                            </p>
+                            <a href="#" class="btn btn-primary mt-auto">View
+                                Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+        <!-- why choose us -->
+        <section class="container py-5">
+            <div class="row g-4">
+
+                <div class="col-md-4 text-center">
+                    <i class="bi bi-heart-fill fs-1 text-danger"></i>
+                    <h4>Healthy Pets</h4>
+                </div>
+
+                <div class="col-md-4 text-center">
+                    <i class="bi bi-truck fs-1 text-primary"></i>
+                    <h4>Fast Delivery</h4>
+                </div>
+
+                <div class="col-md-4 text-center">
+                    <i class="bi bi-shield-check fs-1 text-success"></i>
+                    <h4>Trusted Service</h4>
+                </div>
+
+            </div>
+        </section>
+        <div class="text-center mb-5">
+        <h2 class="fw-bold">Our Pet Services</h2>
+        <p class="text-muted">
+            Professional care and services to keep your pets healthy, happy, and active.
+        </p>
+    </div>
+        <div class="row g-4 py-5 row-cols-1 row-cols-lg-3"> <div
+                class="feature col"> <div
+                    class="feature-icon d-inline-flex align-items-center justify-content-center bg-gradient fs-2 mb-3">
+                    <i class="bi bi-heart-pulse-fill fs-1 text-success "></i><use
+                            xlink:href="#collection"></use></svg> </div> <h3
+                    class="fs-2 text-body-emphasis">Veterinary Care</h3>
+                <p>Expert medical care, regular checkups, and treatment
+                        services to ensure your pet's well-being.</p> 
+                     </div>
+            <div class="feature col"> <div
+                    class="feature-icon d-inline-flex align-items-center justify-content-center  bg-gradient fs-2 mb-3">
+                    <i class="bi bi-scissors fs-1 text-dark"></i><use
+                            xlink:href="#people-circle"></use></svg> </div> <h3
+                    class="fs-2 text-body-emphasis">Pet Grooming</h3>
+                <p>Professional grooming services including bathing,
+                        nail trimming, and coat care.</p> 
+                    </div>
+            <div class="feature col"> <div
+                    class="feature-icon d-inline-flex align-items-center justify-content-center  bg-gradient fs-2 mb-3">
+                    <i class="bi bi-duffle-fill fs-1 text-primary"></i><use
+                            xlink:href="#toggles2"></use></svg> </div> <h3
+                    class="fs-2 text-body-emphasis">Vaccination</h3>
+                <p>Essential vaccinations and preventive healthcare
+                        to protect pets from common diseases.</p> 
+                   </div>
+                   
+        </div>
+        
+        <section class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">What Our Customers Say</h2>
+                <p class="text-muted">
+                    Hear from happy pet owners who found their perfect
+                    companions with us.
+                </p>
+            </div>
+
+            <div id="testimonialCarousel" class="carousel slide"
+                data-bs-ride="carousel">
+
+                <div class="carousel-inner">
+
+                    <!-- Testimonial 1 -->
+                    <div class="carousel-item active">
+                        <div
+                            class="card shadow-sm border-0 mx-auto text-center p-4"
+                            style="max-width: 700px;">
+                            <div class="card-body">
+                                <div class="text-warning fs-4 mb-3">
+                                    ★★★★★
+                                </div>
+
+                                <p class="lead">
+                                    "Best pet store in town! The staff helped us
+                                    find the
+                                    perfect Golden Retriever for our family."
+                                </p>
+
+                                <h5 class="fw-bold mt-3">Priya Sharma</h5>
+                                <small class="text-muted">Dog Owner</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="carousel-item">
+                        <div
+                            class="card shadow-sm border-0 mx-auto text-center p-4"
+                            style="max-width: 700px;">
+                            <div class="card-body">
+                                <div class="text-warning fs-4 mb-3">
+                                    ★★★★★
+                                </div>
+
+                                <p class="lead">
+                                    "Amazing collection of pet food and
+                                    accessories.
+                                    My cat loves everything we purchased!"
+                                </p>
+
+                                <h5 class="fw-bold mt-3">Rahul Verma</h5>
+                                <small class="text-muted">Cat Owner</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 3 -->
+                    <div class="carousel-item">
+                        <div
+                            class="card shadow-sm border-0 mx-auto text-center p-4"
+                            style="max-width: 700px;">
+                            <div class="card-body">
+                                <div class="text-warning fs-4 mb-3">
+                                    ★★★★★
+                                </div>
+
+                                <p class="lead">
+                                    "Excellent grooming and vaccination
+                                    services.
+                                    The team genuinely cares about pet health."
+                                </p>
+
+                                <h5 class="fw-bold mt-3">Sneha Reddy</h5>
+                                <small class="text-muted">Pet Parent</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 4 -->
+                    <div class="carousel-item">
+                        <div
+                            class="card shadow-sm border-0 mx-auto text-center p-4"
+                            style="max-width: 700px;">
+                            <div class="card-body">
+                                <div class="text-warning fs-4 mb-3">
+                                    ★★★★★
+                                </div>
+
+                                <p class="lead">
+                                    "The pet training program worked wonders.
+                                    Our puppy is now much more obedient and
+                                    confident."
+                                </p>
+
+                                <h5 class="fw-bold mt-3">Arjun Kumar</h5>
+                                <small class="text-muted">Pet Owner</small>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Previous Button -->
+                <button class="carousel-control-prev" type="button"
+                    data-bs-target="#testimonialCarousel"
+                    data-bs-slide="prev">
+                    <span
+                        class="carousel-control-prev-icon bg-dark rounded-circle"></span>
+                </button>
+
+                <!-- Next Button -->
+                <button class="carousel-control-next" type="button"
+                    data-bs-target="#testimonialCarousel"
+                    data-bs-slide="next">
+                    <span
+                        class="carousel-control-next-icon bg-dark rounded-circle"></span>
+                </button>
+
+                <!-- Indicators -->
+                <div class="carousel-indicators position-relative mt-4">
+                    <button type="button" data-bs-target="#testimonialCarousel"
+                        data-bs-slide-to="0" class="active bg-primary"></button>
+
+                    <button type="button" data-bs-target="#testimonialCarousel"
+                        data-bs-slide-to="1" class="bg-primary"></button>
+
+                    <button type="button" data-bs-target="#testimonialCarousel"
+                        data-bs-slide-to="2" class="bg-primary"></button>
+
+                    <button type="button" data-bs-target="#testimonialCarousel"
+                        data-bs-slide-to="3" class="bg-primary"></button>
+                </div>
+
+            </div>
+        </section>
+        <!-- contact details -->
+        <section class="container py-5" id="contact">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Contact Us</h2>
+                <p class="text-muted">
+                    Have questions about our pets or services? We'd love to hear
+                    from you!
+                </p>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Contact Information -->
+                <div class="col-lg-5">
+                    <div class="card shadow-sm border-0 h-100">
+                        <div class="card-body p-4">
+
+                            <h3 class="mb-4">Get In Touch</h3>
+
+                            <div class="d-flex align-items-center mb-4">
+                                <i
+                                    class="bi bi-geo-alt-fill text-primary fs-3 me-3"></i>
+                                <div>
+                                    <h6 class="mb-0">Address</h6>
+                                    <small class="text-muted">
+                                        123 Pet Street, Hyderabad, Telangana,
+                                        India
+                                    </small>
+                                </div>
+                            </div>
+
+                            <div class="d-flex align-items-center mb-4">
+                                <i
+                                    class="bi bi-telephone-fill text-success fs-3 me-3"></i>
+                                <div>
+                                    <h6 class="mb-0">Phone</h6>
+                                    <small class="text-muted">
+                                        +91 98765 43210
+                                    </small>
+                                </div>
+                            </div>
+
+                            <div class="d-flex align-items-center mb-4">
+                                <i
+                                    class="bi bi-envelope-fill text-danger fs-3 me-3"></i>
+                                <div>
+                                    <h6 class="mb-0">Email</h6>
+                                    <small class="text-muted">
+                                        support@petparadise.com
+                                    </small>
+                                </div>
+                            </div>
+
+                            <div class="d-flex align-items-center">
+                                <i
+                                    class="bi bi-clock-fill text-warning fs-3 me-3"></i>
+                                <div>
+                                    <h6 class="mb-0">Working Hours</h6>
+                                    <small class="text-muted">
+                                        Mon - Sat : 9:00 AM - 8:00 PM
+                                    </small>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="col-lg-7">
+                    <div class="card shadow-sm border-0">
+                        <div class="card-body p-4">
+
+                            <h3 class="mb-4">Send Us a Message</h3>
+
+                            <form>
+
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label">Full
+                                            Name</label>
+                                        <input type="text" class="form-control"
+                                            placeholder="Enter your name">
+                                    </div>
+
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label">Email
+                                            Address</label>
+                                        <input type="email" class="form-control"
+                                            placeholder="Enter your email">
+                                    </div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label class="form-label">Subject</label>
+                                    <input type="text" class="form-control"
+                                        placeholder="Enter subject">
+                                </div>
+
+                                <div class="mb-3">
+                                    <label class="form-label">Message</label>
+                                    <textarea class="form-control" rows="5"
+                                        placeholder="Write your message here..."></textarea>
+                                </div>
+
+                                <button type="submit"
+                                    class="btn btn-primary btn-lg">
+                                    <i class="bi bi-send-fill"></i>
+                                    Send Message
+                                </button>
+
+                            </form>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <footer class="row row-cols-1 row-cols-sm-2 row-cols-md-5 py-5 my-5 border-top"> <div class="col mb-3"> <a href="/" class="d-flex align-items-center mb-3 link-body-emphasis text-decoration-none" aria-label="Bootstrap"> <svg class="bi me-2" width="40" height="32" aria-hidden="true"><use xlink:href="#bootstrap"></use></svg> </a> <p class="text-body-secondary">© 2025</p> </div> <div class="col mb-3"></div> <div class="col mb-3"> <h5>Section</h5> <ul class="nav flex-column"> <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Home</a></li> <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Features</a></li> <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Pricing</a></li> <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">FAQs</a></li> <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">About</a></li> </ul> </div> <div class="col mb-3"> <h5>Section</h5> <ul class="nav flex-column"> <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Home</a></li> <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Features</a></li> <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Pricing</a></li> <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">FAQs</a></li> <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">About</a></li> </ul> </div> <div class="col mb-3"> <h5>Section</h5> <ul class="nav flex-column"> <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Home</a></li> <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Features</a></li> <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Pricing</a></li> <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">FAQs</a></li> <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">About</a></li> </ul> </div> </footer>
+
+    </body>
+</html>
+    </body>
+</html>
